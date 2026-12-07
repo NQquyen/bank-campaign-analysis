@@ -1,0 +1,3 @@
+model,cv_auc,test_auc,gini,ks,pr_auc,capture_top30,lift_top10,brier
+LogReg,0.768,0.774,0.548,0.424,0.417,0.653,4.302,0.085
+XGBoost,0.799,0.805,0.61,0.489,0.467,0.712,4.529,0.08

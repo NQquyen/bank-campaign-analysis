@@ -1,0 +1,9 @@
+segment,n,wins,conv_pct,ci_low,ci_high
+job = student,938,269,28.68,25.88,31.65
+job = retired,2264,516,22.79,21.11,24.56
+job = blue-collar,9732,708,7.27,6.78,7.81
+job = unknown,288,34,11.81,8.57,16.04
+poutcome = success,1511,978,64.73,62.28,67.09
+contact = cellular,29285,4369,14.92,14.52,15.33
+contact = telephone,2906,390,13.42,12.23,14.71
+balance < 0,3766,210,5.58,4.89,6.36

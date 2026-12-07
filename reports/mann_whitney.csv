@@ -1,0 +1,6 @@
+variable,median_subscribed,median_not,p_value,prob_superiority
+age,38.0,39.0,6.28e-02,0.492
+balance,733.0,417.0,6.59e-101,0.59
+campaign,2.0,2.0,1.95e-71,0.428
+previous,0.0,0.0,3.49e-283,0.602
+duration,426.0,164.0,0.00e+00,0.808

@@ -1,0 +1,4 @@
+strategy,customers,pct_customers,contacts,pct_contacts,subscribers,pct_subscribers,profit
+Contact everyone,9043,100.0,24990,100.0,1058,100.0,-3830
+Top 30% by score,2712,30.0,5546,22.2,753,71.2,9514
+Profit-maximising cut,1896,21.0,3665,14.7,679,64.2,9915
